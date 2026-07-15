@@ -1,1 +1,333 @@
+# Introduction to IT Fundamentals
+*Learning Journal #1*
 
+> **Disclaimer**
+>
+> This article is based on my personal study notes while learning IT fundamentals. It reflects my understanding of the concepts and is part of my journey toward a career in cybersecurity.
+
+---
+
+# Why Learn IT?
+
+Cybersecurity starts with understanding how computers work.
+
+Before learning about hacking, penetration testing, malware, or digital forensics, it's important to understand the fundamentals of Information Technology.
+
+This article covers some of the first concepts I learned, including IT support, algorithms, binary numbers, operating systems, and computer architecture.
+
+---
+
+# What Does an IT Support Specialist Do?
+
+An IT Support Specialist is responsible for keeping computer systems running efficiently.
+
+Typical responsibilities include:
+
+- Installing hardware
+- Installing operating systems
+- Configuring computers
+- Maintaining systems
+- Troubleshooting hardware and software problems
+- Communicating with users
+- Solving technical issues
+
+Although this role focuses on support, these skills are also essential for cybersecurity professionals because you cannot secure systems you don't understand.
+
+---
+
+# A Brief History of Computing
+
+## Punch Cards
+
+One of the earliest methods of storing information was through **punch cards**.
+
+Each card contained holes that represented data or instructions.
+
+Although modern computers no longer use punch cards, they were an important step in the evolution of computing.
+
+```
++----------------------+
+|  o     o      o      |
+|      o          o    |
+| o          o         |
+|    o            o    |
++----------------------+
+
+Example of a punch card
+```
+
+---
+
+# Algorithms
+
+An algorithm is simply a series of steps used to solve a problem.
+
+Think of it as a recipe.
+
+```
+Problem
+   │
+   ▼
+Step 1
+   │
+   ▼
+Step 2
+   │
+   ▼
+Step 3
+   │
+   ▼
+Solution
+```
+
+Examples include:
+
+- Searching for a file
+- Sorting numbers
+- Finding the shortest GPS route
+- Processing an online payment
+
+Every program is built using algorithms.
+
+---
+
+# Cryptography
+
+Cryptography is the practice of protecting information by converting readable information into coded data.
+
+Without cryptography we wouldn't have:
+
+- HTTPS
+- Online banking
+- VPNs
+- Secure passwords
+- Encrypted messaging
+
+```
+Plain Text
+     │
+     ▼
+Encryption
+     │
+     ▼
+Encrypted Data
+     │
+     ▼
+Decryption
+     │
+     ▼
+Original Message
+```
+
+Cryptography is one of the foundations of cybersecurity.
+
+---
+
+# Xerox Alto
+
+The Xerox Alto introduced ideas that modern computers still use today.
+
+Examples include:
+
+- Graphical User Interface (GUI)
+- Computer mouse
+- Windows
+- Icons
+
+Many modern operating systems were inspired by these ideas.
+
+---
+
+# Modern Operating Systems
+
+Today, the most common operating systems are:
+
+- Windows
+- Linux
+- macOS
+
+Each operating system manages computer resources and allows users to interact with hardware.
+
+```
+Applications
+      │
+      ▼
+Operating System
+      │
+      ▼
+Computer Hardware
+```
+
+---
+
+# Binary Numbers
+
+Computers only understand two values.
+
+```
+0
+1
+```
+
+This is called the **Binary Number System**.
+
+Everything inside a computer eventually becomes binary.
+
+For example:
+
+```
+01001000
+01100101
+01101100
+01101100
+01101111
+```
+
+Using character encoding, this becomes:
+
+```
+HELLO
+```
+
+---
+
+# Bits and Bytes
+
+A **bit** is the smallest unit of information.
+
+```
+0
+or
+1
+```
+
+Eight bits make one byte.
+
+```
+1 Byte
+
+┌───┬───┬───┬───┬───┬───┬───┬───┐
+│128│64 │32 │16 │ 8 │ 4 │ 2 │ 1 │
+└───┴───┴───┴───┴───┴───┴───┴───┘
+```
+
+Computers combine millions of bytes to store files, images, videos, and programs.
+
+---
+
+# Character Encoding
+
+Character encoding converts binary values into readable text.
+
+Without character encoding, computers would display only numbers instead of letters.
+
+```
+Binary
+   │
+   ▼
+Character Encoding
+   │
+   ▼
+Letters
+```
+
+---
+
+# The Four Layers of a Computer
+
+One concept I found interesting is how computers can be viewed as four layers.
+
+```
+            USER
+             │
+             ▼
+        APPLICATIONS
+             │
+             ▼
+     OPERATING SYSTEM
+             │
+             ▼
+         HARDWARE
+```
+
+Each layer communicates with the layer below it.
+
+This makes computers easier to use because users don't have to interact directly with hardware.
+
+---
+
+# Abstraction
+
+Abstraction means hiding complexity.
+
+For example:
+
+When you click an icon, you don't need to know:
+
+- CPU instructions
+- Memory addresses
+- Disk operations
+- Hardware signals
+
+The operating system handles all of that for you.
+
+```
+You Click
+
+    ▼
+
+Operating System
+
+    ▼
+
+Hardware Executes
+```
+
+---
+
+# Key Takeaways
+
+✔ IT Support is about installing, maintaining and troubleshooting computers.
+
+✔ Algorithms are step-by-step instructions.
+
+✔ Binary is the language computers understand.
+
+✔ Character encoding converts binary into readable text.
+
+✔ Operating systems manage computer resources.
+
+✔ Abstraction hides complexity from users.
+
+✔ Cryptography protects information.
+
+---
+
+# Why This Matters for Cybersecurity
+
+These concepts are the foundation of cybersecurity.
+
+Understanding:
+
+- operating systems
+- binary
+- algorithms
+- cryptography
+- hardware
+
+will make it much easier to learn topics like:
+
+- Linux
+- Networking
+- Ethical Hacking
+- Malware Analysis
+- Digital Forensics
+- Cloud Security
+
+Every cybersecurity professional starts with understanding how computers work.
+
+---
+
+## Next Article
+
+➡️ **Computer Hardware Fundamentals**
