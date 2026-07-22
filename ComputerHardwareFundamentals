@@ -1,0 +1,312 @@
+# Computer Hardware Fundamentals
+*Learning Journal #2*
+
+> **Disclaimer**
+>
+> This article is based on my personal study notes while learning IT fundamentals. It reflects my understanding of the concepts and is part of my journey toward a career in cybersecurity.
+
+---
+
+# Why Learn About Computer Hardware?
+
+Every application we use depends on physical components working together.
+
+Whether you're browsing the internet, writing code, or running a virtual machine, your computer relies on hardware to execute every instruction. Understanding these components is essential for anyone entering IT or cybersecurity because many performance issues and security vulnerabilities originate at the hardware level.
+
+In this article, I'll explain the basic hardware components that make a computer function and how they communicate with one another.
+
+---
+
+# What is Computer Hardware?
+
+Computer hardware refers to the physical parts of a computer that you can see and touch.
+
+Unlike software, which consists of programs and applications, hardware provides the resources needed to process data, store information, and interact with users.
+
+Examples include:
+
+- Motherboard
+- Processor (CPU)
+- Memory (RAM)
+- Storage Devices (SSD/HDD)
+- Graphics Card (GPU)
+- Power Supply
+- Expansion Cards
+
+Together, these components create a complete computer system.
+
+---
+
+# The Motherboard
+
+The motherboard is the main circuit board inside a computer.
+
+Almost every hardware component connects to the motherboard, allowing them to communicate with one another.
+
+Think of it as the city's road network.
+
+Just as roads connect different parts of a city, the motherboard connects every hardware component so information can travel between them.
+
+```
+                    Motherboard
+
+        +--------------------------------+
+        |                                |
+        |      CPU Socket                |
+        |                                |
+        |  RAM Slots                     |
+        |                                |
+        |  PCIe Expansion Slots          |
+        |                                |
+        |  SATA / M.2 Storage Ports      |
+        |                                |
+        +--------------------------------+
+```
+
+Without the motherboard, the individual components would not be able to exchange information.
+
+---
+
+# The Central Processing Unit (CPU)
+
+The CPU, or Central Processing Unit, is often called the **brain of the computer**.
+
+It performs calculations, executes instructions, and processes data from programs running on the system.
+
+Whenever you:
+
+- Open an application
+- Browse a website
+- Watch a video
+- Compile code
+
+the CPU is continuously processing instructions.
+
+```
+User Action
+      │
+      ▼
+Application
+      │
+      ▼
+CPU Processes Instructions
+      │
+      ▼
+Result Displayed
+```
+
+The faster the CPU processes instructions, the more efficiently the computer performs.
+
+---
+
+# Random Access Memory (RAM)
+
+RAM is the computer's temporary working memory.
+
+Whenever an application is opened, its data is loaded into RAM so the processor can access it quickly.
+
+Unlike storage devices, RAM loses its contents when the computer is turned off.
+
+```
+Application
+
+      │
+
+      ▼
+
+RAM
+
+      │
+
+      ▼
+
+CPU
+```
+
+More RAM allows multiple applications to run smoothly at the same time.
+
+---
+
+# The Chipset
+
+The chipset controls communication between different hardware components.
+
+In older computer systems, the chipset consisted of two chips:
+
+- Northbridge
+- Southbridge
+
+Although modern processors have integrated many of these functions, understanding these concepts provides valuable insight into computer architecture.
+
+---
+
+# Northbridge
+
+The Northbridge managed communication between high-speed components such as:
+
+- CPU
+- RAM
+- Graphics Card
+
+```
+CPU
+ │
+ ▼
+Northbridge
+ │
+ ├──────── RAM
+ │
+ └──────── Graphics Card
+```
+
+Its main responsibility was ensuring fast communication between these critical components.
+
+---
+
+# Southbridge
+
+The Southbridge handled communication with slower devices such as:
+
+- USB devices
+- Hard drives
+- Audio
+- Network interfaces
+- Keyboard
+- Mouse
+
+```
+Southbridge
+     │
+     ├── USB
+     ├── Hard Drive
+     ├── Keyboard
+     ├── Mouse
+     └── Network Card
+```
+
+Although modern systems no longer use a separate Southbridge chip, its responsibilities still exist within newer chipsets.
+
+---
+
+# Expansion Slots
+
+Expansion slots allow additional hardware to be installed into a computer.
+
+Examples include:
+
+- Graphics cards
+- Wi-Fi adapters
+- Sound cards
+- Capture cards
+- Network interface cards
+
+```
+Motherboard
+
+│
+
+├── Graphics Card
+
+├── Network Card
+
+├── Sound Card
+
+└── Storage Controller
+```
+
+These slots make computers flexible and easy to upgrade.
+
+---
+
+# Memory Controller
+
+The Memory Controller manages communication between the CPU and RAM.
+
+Its role is to ensure that data moves quickly and efficiently between memory and the processor.
+
+```
+CPU
+ │
+ ▼
+Memory Controller
+ │
+ ▼
+RAM
+```
+
+Modern processors usually include the memory controller directly inside the CPU, reducing communication delays and improving performance.
+
+---
+
+# How Hardware Components Work Together
+
+Every hardware component has a specific responsibility, but none of them work alone.
+
+```
+               USER
+                 │
+                 ▼
+          Operating System
+                 │
+                 ▼
+                CPU
+                 │
+        ┌────────┴────────┐
+        ▼                 ▼
+      RAM             Storage
+        │                 │
+        └────────┬────────┘
+                 ▼
+            Motherboard
+```
+
+The motherboard acts as the communication hub, ensuring each component can exchange information efficiently.
+
+---
+
+# Why This Matters for Cybersecurity
+
+Understanding computer hardware is important because many cybersecurity concepts depend on knowing how systems operate beneath the operating system.
+
+Examples include:
+
+- Secure Boot
+- TPM (Trusted Platform Module)
+- Firmware security
+- Hardware-based attacks
+- Memory forensics
+- Device security
+
+Before securing a system, it's important to understand how its hardware functions.
+
+---
+
+# Key Takeaways
+
+✔ Hardware consists of the physical components inside a computer.
+
+✔ The motherboard connects every hardware component.
+
+✔ The CPU executes instructions and processes data.
+
+✔ RAM provides temporary working memory.
+
+✔ The chipset manages communication between devices.
+
+✔ Expansion slots allow hardware upgrades.
+
+✔ Understanding hardware provides a strong foundation for cybersecurity.
+
+---
+
+# Conclusion
+
+Learning about computer hardware has helped me understand what happens inside a computer every time I press the power button or launch an application.
+
+Although these components often remain hidden from users, they work together continuously to keep the system running efficiently. Building a strong understanding of hardware is an important step toward learning operating systems, networking, and cybersecurity.
+
+---
+
+## Next Article
+
+➡️ **BIOS, UEFI & The Boot Process Explained**
